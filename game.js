@@ -632,7 +632,7 @@ function drawWorld(cx, cheer) {
   for (const [sx, sy, ph] of STARS) if (Math.sin(animT * 2 + ph) > -0.3) { g.fillStyle = '#fff'; g.fillRect(sx, sy, 1, 1); }
   tile(M_FAR, -cx * 0.04, 54);
   tile(M_NEAR, -cx * 0.1, 68);
-  tile(STANDS[Math.floor(animT * (cheer ? 8 : 3)) % 2], -cx * 0.5, 98);
+  tile(STANDS[Math.abs(Math.floor(animT * (cheer ? 8 : 3))) % 2], -cx * 0.5, 98);
 
   // 광고판 펜스
   g.fillStyle = PAL.k; g.fillRect(0, 127, W, 14);
@@ -952,7 +952,7 @@ if (document.fonts && document.fonts.load) {
 }
 let last = performance.now();
 function loop(now) {
-  const dt = Math.min(0.05, (now - last) / 1000);
+  const dt = Math.max(0, Math.min(0.05, (now - last) / 1000));
   last = now;
   update(dt);
   render();
