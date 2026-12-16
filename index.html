@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>BUNNY DASH! 토끼 vs 카피바라</title>
+<meta name="description" content="스페이스 바를 연타해서 카피바라 대마왕을 이겨라! 레트로 8비트 100m 달리기 게임">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐰</text></svg>">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri/dist/galmuri.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="wrap">
+    <div id="marquee"><span>★ BUNNY DASH ★ 토끼 vs 카피바라 대마왕 ★ INSERT COIN ★</span></div>
+    <div id="screen">
+      <canvas id="game" aria-label="BUNNY DASH 게임 화면"></canvas>
+      <div class="crt"></div>
+    </div>
+    <div id="touch">
+      <button id="btnJump" tabindex="-1">JUMP ↑</button>
+      <button id="btnRun" tabindex="-1">RUN!! 연타</button>
+    </div>
+    <p id="help">
+      <b>SPACE</b> 연타: 달리기 · <b>↑</b> 점프 · <b>M</b> 소리 · <b>ESC</b> 타이틀
+      <button id="mute" tabindex="-1">♪ SOUND ON</button>
+    </p>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
